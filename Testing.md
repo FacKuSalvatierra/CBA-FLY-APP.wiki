@@ -9,7 +9,7 @@ Para aplicarla es una buena práctica es llevar a cabo una planificación y dise
 
 - Definir datos de prueba relevantes y condiciones de prueba.
 
-#Casos de prueba
+# Casos de prueba
 
 - Caso de Prueba 1:
 
@@ -17,7 +17,7 @@ Para aplicarla es una buena práctica es llevar a cabo una planificación y dise
 
 - Caso de Prueba 3:
 
-##Detalle de evidencias
+## Detalle de evidencias
 
 - CP 1:
 
