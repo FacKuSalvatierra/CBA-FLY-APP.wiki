@@ -4,6 +4,8 @@
 
 Nuestro Kanban: https://github.com/users/FacKuSalvatierra/projects/5
 
+Documento IEEE830 en Google Docs, comentarios permitidos: https://docs.google.com/document/d/18ci4TgWc4zHRZlbCx32Q3vl2WXvgo71B/
+
 Podés ver nuestra Landing Page acá: https://cbafly-3f52e.web.app/app
 
 Esta Wiki es exclusiva para la aplicación móvil que acompaña al repositorio [CBA-Fly](https://github.com/FacKuSalvatierra/CBA-FLY).<br>
