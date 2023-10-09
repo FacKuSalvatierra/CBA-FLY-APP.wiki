@@ -9,7 +9,12 @@ Para aplicarla es una buena práctica es llevar a cabo una planificación y dise
 
 - Definir datos de prueba relevantes y condiciones de prueba.
 
+
+***
+
 **Se enlaza un Excel de Google con los correspondientes casos de prueba: https://docs.google.com/spreadsheets/d/16UbE4XhyzOl-kdsr-T7eBDRMeqZadY9geFLpo-ZwXlU/edit?usp=sharing**
+
+***
 
 # Casos de prueba
 
