@@ -12,4 +12,4 @@ Cada Sprint tendrá el registro de todas las ceremonias de Scrum:
 - *Sprint Planning*, al comienzo de cada Sprint.
 - *Daily Scrums* con las reuniones diarias.
 - *Sprint Review* al final del Sprint para inspeccionar los realizado.
-- *Retrospective* para inspeccionar el equipo y levantar mejoras que se apliquen en el siguiente Sprint.
+- *Sprint Retrospective* para inspeccionar el equipo y levantar mejoras que se apliquen en el siguiente Sprint.
