@@ -15,19 +15,3 @@ Para aplicarla es una buena práctica es llevar a cabo una planificación y dise
 **Se enlaza un Excel de Google con los correspondientes casos de prueba: https://docs.google.com/spreadsheets/d/16UbE4XhyzOl-kdsr-T7eBDRMeqZadY9geFLpo-ZwXlU/edit?usp=sharing**
 
 ***
-
-# Casos de prueba
-
-- Caso de Prueba 1:
-
-- Caso de Prueba 2:
-
-- Caso de Prueba 3:
-
-## Detalle de evidencias
-
-- CP 1:
-
-- CP 2:
-
-- CP 3:
