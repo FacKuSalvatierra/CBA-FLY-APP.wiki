@@ -2,6 +2,8 @@
 
 # ¡Bienvenidos a nuestra Wiki!
 
+Nuestro Kanban: https://github.com/users/FacKuSalvatierra/projects/5
+
 Podés ver nuestra Landing Page acá: https://cbafly-3f52e.web.app/app
 
 Esta Wiki es exclusiva para la aplicación móvil que acompaña al repositorio [CBA-Fly](https://github.com/FacKuSalvatierra/CBA-FLY).<br>
