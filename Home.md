@@ -8,7 +8,8 @@
 
  - Nuestra Landing Page acá: https://cbafly-3f52e.web.app/app
 
-Esta Wiki es exclusiva para la aplicación móvil que acompaña al repositorio [CBA-Fly](https://github.com/FacKuSalvatierra/CBA-FLY).<br>
+<br> Esta Wiki es exclusiva para la aplicación móvil que acompaña al repositorio [CBA-Fly](https://github.com/FacKuSalvatierra/CBA-FLY). <br>
+<br>
 Aquí llevaremos los registros de las meetings y compilaremos toda la información adicional necesaria.<br>
 Cada Sprint tendrá el registro de todas las ceremonias de Scrum:
 - *Sprint Planning*, al comienzo de cada Sprint.
